@@ -1,0 +1,13 @@
+{
+  "name": "one-note-one-fen",
+  "version": "0.8.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test test/core.test.js test/tutorial.test.js",
+    "test:browser": "npm run build && node test/mobile-flow.cjs && node test/scene-motion.cjs && node test/wechat.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

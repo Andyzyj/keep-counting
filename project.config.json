@@ -1,0 +1,13 @@
+{
+  "description": "一张一分 · 第一班点钞原型",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "一张一分",
+  "miniprogramRoot": "dist/wechat/",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "minified": false
+  }
+}
