@@ -1,8 +1,8 @@
 {
-  "description": "一张一分 · 第一班点钞原型",
+  "description": "点钞机别停 · Keep Counting",
   "compileType": "game",
   "appid": "touristappid",
-  "projectname": "一张一分",
+  "projectname": "点钞机别停",
   "miniprogramRoot": "dist/wechat/",
   "setting": {
     "urlCheck": false,

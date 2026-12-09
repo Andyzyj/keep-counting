@@ -17,5 +17,5 @@ const bundle='(function(modules){\n"use strict";\nconst cache={};\nfunction requ
 fs.writeFileSync(path.join(webDir,'counter.js'),bundle);
 const shell=fs.readFileSync(path.join(root,'index.html'),'utf8');
 fs.writeFileSync(path.join(webDir,'index.html'),shell);
-fs.writeFileSync(path.join(root,'dist','一张一分.html'),shell.replace('<script src="./counter.js"></script>',()=>'<script>'+bundle.replace(/<\/script/gi,'<\\/script')+'</script>'));
+fs.writeFileSync(path.join(root,'dist','点钞机别停.html'),shell.replace('<script src="./counter.js"></script>',()=>'<script>'+bundle.replace(/<\/script/gi,'<\\/script')+'</script>'));
 console.log('已生成手机网页和微信小游戏 project.config.json 对应的运行文件。');
